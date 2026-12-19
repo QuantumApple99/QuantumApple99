@@ -1,16 +1,17 @@
 # Aniket Panthri
 
-AI engineer building LLM systems end to end: agents, retrieval and evaluation. MS Data Science at the University of Michigan (May 2027); previously a year of production full-stack engineering at FedEx.
+I build LLM systems: agents, retrieval and evaluation. I'm doing an MS in Data Science at the University of Michigan (graduating May 2027), and before that I spent a year as a full-stack engineer at FedEx.
 
-**Selected work**
-- **LifeOS:** autonomous Claude agent that runs 3× a day on scheduled cloud tasks, turning Canvas deadlines and Gmail replies (via MCP tools) into a daily plan; 82 unattended runs, prompt-injection guardrails, 419 unit tests.
-- **LLM natural-language catalog (UMich Ross research):** GPT-5 turns questions into schema-validated filters over a SQLite index of a 50-state K-12 data repository; validated against a frozen ~30-question benchmark and handed off to UM IT.
-- **Legislative biography corpus (UMich School of Information research):** LangChain + Claude pipeline that turned 31 scanned legislative volumes into a 1,756-biography research corpus, with Pydantic-validated GPT-5 enrichment.
-- **[lidar-camera-fusion](https://github.com/QuantumApple99/lidar-camera-fusion):** LiDAR-coverage gating on DETR-ResNet-50 halves false positives on KITTI (373 → 185), with an oracle ablation of the remaining headroom.
-- **FedEx:** shipped Short Term Pricing (~$2.5M estimated savings) and led a Java → Angular/Spring Boot migration that cut response times ~30%.
+### Selected work
 
-**Currently:** going deeper on LLM evaluation and GPU inference (C++/CUDA, vLLM).
+- **LifeOS:** a Claude agent that runs three times a day as a scheduled cloud task. It reads my Canvas deadlines and Gmail replies through MCP tools and turns them into a daily plan. It has completed 82 unattended runs and has prompt-injection guardrails and 419 unit tests.
+- **LLM catalog search (UMich Ross research):** GPT-5 turns plain-English questions into schema-validated filters over a SQLite index of a 50-state K-12 data repository. I tested it against a fixed set of about 30 questions and handed it off to UM IT.
+- **Legislative biography corpus (UMich School of Information research):** a LangChain + Claude pipeline that turned 31 scanned legislative volumes into a corpus of 1,756 biographies covering every Democrat in the Michigan House since 1965, with GPT-5 enrichment validated by Pydantic.
+- **[lidar-camera-fusion](https://github.com/QuantumApple99/lidar-camera-fusion):** filtering DETR-ResNet-50 detections by LiDAR coverage cut false positives on KITTI in half (373 → 185). An oracle experiment shows how much more a depth check could add.
+- **FedEx:** shipped Short Term Pricing (about $2.5M in estimated savings) and led a Java → Angular/Spring Boot migration that cut response times by about 30%.
 
-**Stack:** Python, SQL, C++, TypeScript · LangChain, Claude & OpenAI APIs, MCP · PyTorch, Hugging Face · pandas, PostgreSQL/SQLite · Angular, Spring Boot
+Right now I'm learning more about LLM evaluation and GPU inference (C++/CUDA, vLLM).
+
+Stack: Python, SQL, C++, TypeScript · LangChain, Claude and OpenAI APIs, MCP · PyTorch, Hugging Face · pandas, PostgreSQL/SQLite · Angular, Spring Boot
 
 [LinkedIn](https://www.linkedin.com/in/aniket-panthri-aab74821b) · apanthri@umich.edu
